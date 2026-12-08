@@ -1,6 +1,6 @@
-# Simulateur-Physique-
+# Simulateur-Physique
 Simulateur de particules physiques en JS. Mon projet le plus avancé en JS
-👉 **[Jouer en ligne (Tester le jeu)]([https://artuh36.github.io/Snake-JS/](https://artuh36.github.io/Snake-JS/))**
+👉 **[Jouer en ligne (Tester le jeu)](https://artuh36.github.io/Simulateur-Physique-/)**
 
 <img width="1920" height="889" alt="image" src="https://github.com/user-attachments/assets/f3fb9792-e503-453b-8492-d13206e8f2df" />
 <img width="1920" height="888" alt="image" src="https://github.com/user-attachments/assets/a3e66c0a-060e-4ceb-88e5-769f4ef70e02" />
